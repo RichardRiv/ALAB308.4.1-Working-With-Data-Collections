@@ -5,7 +5,7 @@ Lab Assignment.
 
 ## Part 1:
 
-Not done here bcause it was a previous assignment.
+Not done here because it was a previous assignment.
 
 ## Part 2:
 
